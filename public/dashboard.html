@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Blog Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Blog Dashboard</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <button onclick="logout()">Logout</button>
+    </nav>
+
+    <div class="container">
+
+        <!-- Create Blog -->
+
+        <div class="card">
+
+            <h2>Create Blog Post</h2>
+
+            <form id="postForm">
+
+                <input type="text" id="title" placeholder="Post Title" required>
+
+                <textarea id="content" placeholder="Write your blog..." required></textarea>
+
+                <button type="submit">
+                    Publish
+                </button>
+
+            </form>
+
+        </div>
+
+        <!-- All Posts -->
+
+        <div id="posts">
+
+            <!-- Posts Loaded Here -->
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
